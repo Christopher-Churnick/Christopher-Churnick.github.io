@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8" />
-	<title>Christopher Churnick — Resume</title>
-	<link type="text/css" rel="stylesheet" href="resume.css" />
+    <meta charset="utf-8" />
+    <title>Christopher Churnick — Resume</title>
+    <link type="text/css" rel="stylesheet" href="resume.css" />
 </head>
 <body>
 
@@ -14,66 +14,56 @@
 
 <p><strong>Professional Summary:</strong></p>
 <p align="justify">
-    Enterprise Systems Advisor, Certified SAFe Agilist, and Certified Scrum Master (CSM since 2011) with nearly 20 years of experience in product management, project delivery, and Agile leadership across early-stage startups and Fortune 150/300 financial enterprises. Founder of Bearing Tutela and Agile Release Train Engineer (RTE) managing security and compliance portfolios, digital transformation, and enterprise orchestration architecture.
+    Enterprise Systems Advisor, SAFe Release Train Engineer (RTE), and Certified Scrum Master (CSM since 2011) with nearly 20 years of experience leading product management, Agile delivery, and large-scale engineering transformations across Fortune 150/300 financial enterprises. Founder of Bearing Tutela and Strategic Delivery Consultant specializing in security and compliance portfolios, Program Increment (PI) execution, and custom enterprise orchestration.
 </p>
 
 <p><strong>Professional Experience:</strong></p>
 
 <p><u>Founder & Principal Advisor, Bearing Tutela</u> — 2026 - Present</p>
 <p align="justify">
-    Advise traditional enterprises undergoing digital transformation on product-centric systems design and custom internal orchestration tooling.<br />
-    Develop operational maturity and deterministic governance frameworks for enterprise delivery organizations.
+    Advise traditional enterprises undergoing digital transformation on product-centric systems design and bespoke internal orchestration tooling.<br />
+    Develop deterministic governance and operational maturity frameworks for complex delivery organizations.
 </p>
 
-<p><u>Agile Release Train Engineer (RTE), Enterprise Information Security</u> — Current</p>
+<p><u>Strategic Delivery Consultant, TEKsystems (Contract)</u> — May 2024 - Present</p>
 <p align="justify">
-    Facilitate Program Increment (PI) planning, risk management, and cross-team execution across a security and compliance portfolio.<br />
-    Align engineering, product, and compliance stakeholders around SAFe cadence and executive telemetry.
+    Serve as Agile Release Train Engineer (RTE) within SAFe, facilitating Program Increment (PI) planning and cross-team alignment across an enterprise security and compliance portfolio.<br />
+    Drive delivery predictability, risk mitigation, and executive governance telemetry across distributed engineering and compliance teams.
 </p>
 
-<p><u>Product Manager, Quick Schools</u> — 2015</p>
+<p><u>Strategic Delivery Consultant, TEKsystems (Contract, Remote)</u> — Mar 2022 - Mar 2024</p>
 <p align="justify">
-    Represented the customer internally for the organization.<br />
-    Recommended nature and scope of features for the product and assessed product market data.<br />
-    Gathered product requirements and mocked out preliminary designs to maintain look and feel across modules.
+    Led enterprise Agile delivery, Release Train execution, and value stream alignment across Fortune 150/300 financial services engagements.<br />
+    Partnered with product, engineering, and executive leadership to track KRIs, streamline dependencies, and improve delivery throughput.
 </p>
 
-<p><u>Lead Technologist, SFT</u> — 2014 - 2015</p>
+<p><u>Release Train Engineer, ADP (Norfolk, VA)</u> — Jan 2019 - Mar 2022</p>
 <p align="justify">
-    Directed day-to-day IT operations for over 100 staff and managed dozens of vendor relationships.<br />
-    Designed, planned, and executed an overhaul of the network infrastructure.<br />
-    Curated a backlog of hundreds of stories for the organizational IT roadmap, mitigated schedule risks, and deployed internal project transparency tools.
+    Facilitated Program Increment (PI) planning, Inspect & Adapt sessions, and cross-team dependency resolution for enterprise product delivery.<br />
+    Mitigated program-level risks, removed systemic impediments, and elevated release predictability and executive reporting.
 </p>
 
-<p><u>CSM / QA Lead, Muteswan</u> — June 2011 - May 2014</p>
+<p><u>Scrum Master, ADP (Norfolk, VA)</u> — Apr 2017 - Jan 2019</p>
 <p align="justify">
-    Led mobile testing for Android, managed product development, and optimized product interface for HCI through a 2011 launch.<br />
-    Maintained item backlog, burndown charts, and release artifacts while leading Scrum ceremonies and story pointing.
+    Coached multiple cross-functional Agile teams on Scrum, Kanban, backlog refinement, and empirical sprint forecasting.<br />
+    Collaborated with Product Owners and engineering leads to accelerate delivery cadence and release quality.
 </p>
 
-<p><u>CSM / Agile Coach, Capital One</u> — May 2013 - September 2013</p>
+<p><u>Technical Business Analyst / Product Owner, West Corporation (San Francisco Bay Area)</u> — Oct 2015 - Dec 2016</p>
 <p align="justify">
-    Served as CSM for four cross-functional teams delivering multiple software suites simultaneously.<br />
-    Coached teammates on customized Rally workflows, unified agile and non-agile teams, and implemented a Jenkins CI prototype.<br />
-    Coordinated business owner priorities and led UAT and end-of-sprint demos.
-</p>
-
-<p><u>SQA Lead / CSM, Measured Progress</u> — October 2006 - October 2012</p>
-<p align="justify">
-    Collaborated with QA teams on regression, feature, unit, BDD, TDD, SOAP/WSDL, and RESTful integration testing.<br />
-    Built full-stack test scripts in Python and PHP and supported code reviews, XSD/XML management, and early CI adoption.<br />
-    Partnered with C-level management to remove impediments and drive organizational Agile adoption.
+    Translated business and customer needs into prioritized product backlogs, technical requirements, and user stories.<br />
+    Guided engineering and QA teams through full-lifecycle delivery of enterprise communications solutions.
 </p>
 
 <p><strong>Technical Skills:</strong></p>
-<p>Enterprise & Agile: SAFe (RTE, PI Planning), Scrum, Kanban, Lean, InfoSec & Compliance Governance, Product Design</p>
-<p>Languages & Web: Python, SQL, JavaScript, HTML, CSS, Node.js, Go, Ruby, .NET</p>
-<p>DevOps & Cloud: Linux, AWS, Git, GitHub, Docker, Vagrant, OAuth 2.0, SAML, Jenkins CI</p>
+<p>Enterprise & Agile: SAFe (RTE, PI Planning), Scrum, Kanban, Lean, InfoSec & Compliance Governance, Product Ownership & Design</p>
+<p>Languages & Web: Python, SQL, JavaScript, HTML5, CSS3, Node.js, Go, .NET</p>
+<p>DevOps & Cloud: Linux, AWS, Git, GitHub, Docker, OAuth 2.0, SAML, Jenkins CI</p>
 <p>Databases & Network: PostgreSQL, MySQL, MongoDB, TCP/IP, DNS</p>
-<p>Management & QA: Atlassian (Jira, Confluence, Bamboo), Rally, VersionOne, Cucumber, Zephyr, cURL</p>
+<p>Management & Governance: Atlassian Suite (Jira, Confluence, Bamboo), Rally, VersionOne</p>
 
 <p><strong>Education & Certifications:</strong></p>
-<p>Harvard Extension School: Continuing Education in Computer Science & Databases (2000, 2007, 2025–Present)</p>
+<p>Harvard Extension School: Continuing Education in Computer Science, Algorithms & Databases (2000, 2007, 2025–Present)</p>
 <p>University of Southern Maine: Undergraduate Coursework (1999)</p>
 <p>Certifications: SAFe Agilist • Certified Scrum Master (CSM)</p>
 
